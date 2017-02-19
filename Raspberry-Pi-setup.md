@@ -29,8 +29,11 @@ Note that the fadecandy server will be running on port 7890.
 4. Set up our lights application:
 
 `    cd`
+
     `git clone https://github.com/firebears-frc/2016_Lights.git`
+
     `cd 2016_Lights`
+
     `ant install`
 
 Set up a systemd unit file at: `/lib/systemd/system/lights.service` 

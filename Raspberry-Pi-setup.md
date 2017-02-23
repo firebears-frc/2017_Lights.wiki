@@ -2,15 +2,13 @@
 
 2. Resize your chip using `sudo raspi-config` . You can also change the boot options so Jessie doesn't start up in the windowing environment.
 
-`    sudo raspi-config`
-
-`    sudo apt-get update`
-
-`    sudo apt-get upgrade`
-
-`    sudo rpi-update`
-
-`    sudo apt-get install git emacs cmake ant cheese`
+```
+sudo raspi-config
+sudo apt-get update
+sudo apt-get upgrade
+sudo rpi-update
+sudo apt-get install git emacs cmake ant cheese
+```
 
 3. Loading the Fadecandy server:
 

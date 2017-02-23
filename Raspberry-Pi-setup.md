@@ -1,3 +1,5 @@
+## Raspberry Pi setup
+
 * Image your SD chip with the latest version of Raspbian Jesse.
 
 * Resize your chip using `sudo raspi-config` . You can also change the boot options so Jessie doesn't start up in the windowing environment.

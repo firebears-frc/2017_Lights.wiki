@@ -17,7 +17,7 @@ sudo mv fadecandy-package-02 /etc/
 sudo chown -R root:root /etc/fadecandy-package-02
 ```
 
-Add a fadecandy config file at `/home/pi/fcserver.config` whose contents will depend on your lighting setup.
+Add a fadecandy config file at [`/home/pi/fcserver.config`](fcserver.config) whose contents will depend on your lighting setup.
 Add a systemd unit file at [`/lib/systemd/system/fcserver.service`](fcserver.service)
 Set up auto-run using systemctl: 
 
@@ -39,5 +39,5 @@ cd 2016_Lights
 ant install
 ```
 
-Set up a systemd unit file at: `/lib/systemd/system/lights.service` 
+Set up a systemd unit file at: [`/lib/systemd/system/lights.service`](lights.service)
 Reload and enable, as above.

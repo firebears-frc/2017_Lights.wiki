@@ -1,7 +1,6 @@
 * Image your SD chip with the latest version of Raspbian Jesse.
 
 * Resize your chip using `sudo raspi-config` . You can also change the boot options so Jessie doesn't start up in the windowing environment.
-
 ```
 sudo raspi-config
 sudo apt-get update
@@ -11,7 +10,6 @@ sudo apt-get install git emacs cmake ant cheese
 ```
 
 * Loading the Fadecandy server:
-
 ```
 wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
 tar -xf package-02.tar.gz
@@ -20,7 +18,7 @@ sudo chown -R root:root /etc/fadecandy-package-02
 ```
 
 Add a fadecandy config file at `/home/pi/fcserver.config` whose contents will depend on your lighting setup.
-Add a systemd unit file at `/lib/systemd/system/fcserver.service` 
+Add a systemd unit file at [`/lib/systemd/system/fcserver.service`](fcserver.service)
 Set up auto-run using systemctl: 
 
 ```

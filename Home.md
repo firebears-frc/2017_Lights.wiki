@@ -36,8 +36,8 @@ Note that the fadecandy server will be running on port 7890.
 
 ```
 cd
-git clone https://github.com/firebears-frc/2016_Lights.git
-cd 2016_Lights
+git clone https://github.com/firebears-frc/2017_Lights.git
+cd 2017_Lights
 ant install
 ```
 
